@@ -12,6 +12,8 @@ To set up the whole environment you will need:
 - [Terraform](https://learn.hashicorp.com/terraform/getting-started/install.html) installed on your local machine.
 - A database with imported and preprocessed openstreetmap-data that is accessible from your AWS account. It could be a RDS-Instance in AWS or something totally different with another provider.
 
+This tutorial assumes that you have all this set up and ready.
+
 ## Initial Setup
 
 ### AWS Credentials
@@ -19,3 +21,7 @@ To set up the whole environment you will need:
 - go to IAM and create a new user
 - create an access key for that user
 - run `aws configure` and enter the access keys incl. secret key as prompted.
+
+### Hosted Zone
+
+To make the tileserver and website available you need to set up a hosted zone with AWS Route 53. 
