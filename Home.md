@@ -1,3 +1,6 @@
+## Introduction
 Welcome to the cloud-tileserver wiki!
 
-* [Tutorial](Tutorial) - A detailled description on how to set up the tileserver.
+## Articles
+
+* [Tutorial - A detailed description on how to set up the tile-server](Tutorial)
