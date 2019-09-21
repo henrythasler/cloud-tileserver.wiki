@@ -16,7 +16,17 @@ This tutorial assumes that you have all this set up and ready.
 
 ## Initial Setup
 
-### AWS Credentials
+You will need the following information to deploy the terraform config:
+
+item | description
+---|---
+`postgres_host` | 
+`postgres_password` |
+`vpc_id` |
+`route_id` |
+`certificate_arn` |
+
+### AWS Credentials for terraform
 
 - go to IAM and create a new user
 - create an access key for that user
@@ -25,3 +35,12 @@ This tutorial assumes that you have all this set up and ready.
 ### Hosted Zone
 
 To make the tileserver and website available you need to set up a hosted zone with AWS Route 53. 
+
+### Certificate
+
+
+
+### optional: AWS Credentials for travis-ci
+
+If you want to use [travis-ci](https://travis-ci.org) to deploy the code to lambda, you need to set up a user in IAM as described in [Lambda Deployment](https://docs.travis-ci.com/user/deployment/lambda)
+
